@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Funngro - The best platform bridging Teenlancers and Companies for real-world projects." />
+    <title>Funngro | Teenlancers & Companies</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet" />
+  </head>
+  <body class="relative">
+    <div class="bg-blob blob-1"></div>
+    <div class="bg-blob blob-2"></div>
+    
+    <nav class="fixed w-full z-50 glass shadow-none px-6 py-4 flex justify-between items-center rounded-b-2xl max-w-7xl mx-auto left-0 right-0 top-0 text-white">
+      <div class="text-2xl font-extrabold tracking-tight bg-clip-text text-transparent bg-gradient-to-r from-indigo-400 to-pink-500">
+        Funngro
+      </div>
+      <div class="gap-6 hidden md:flex font-medium">
+        <a href="#teenlancers" class="hover:text-indigo-300 transition-colors">Teenlancers</a>
+        <a href="#companies" class="hover:text-pink-300 transition-colors">Companies</a>
+        <a href="/steps.html" class="hover:text-indigo-400 transition-colors">How it works</a>
+      </div>
+      <button id="applyBtn" class="bg-[#84CC16] hover:bg-[#65A30D] text-[#0F172A] px-6 py-2 rounded-full font-semibold shadow-lg shadow-[#84CC16]/30 transform transition hover:-translate-y-1">
+        Apply Now
+      </button>
+    </nav>
+
+    <main class="pt-32 pb-20 px-4 max-w-7xl mx-auto">
+      <!-- Hero Section -->
+      <section class="text-center py-20 animate-float">
+        <h1 class="text-5xl md:text-7xl font-extrabold mb-6 leading-tight">
+          Earn. Learn. <br/><span class="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 to-pink-500">Accelerate </span>Your Future.
+        </h1>
+        <p class="text-lg md:text-xl text-slate-300 mb-10 max-w-2xl mx-auto">
+          Teenlancers connect with leading companies. Build your portfolio, gain experience, and earn while you learn.
+        </p>
+        <div class="flex flex-col sm:flex-row justify-center gap-4">
+          <a href="/steps.html" class="px-8 py-4 bg-[#84CC16] hover:bg-[#65A30D] text-[#0F172A] rounded-full font-bold shadow-lg shadow-[#84CC16]/30 transition transform hover:-translate-y-1">
+            See How It Works
+          </a>
+        </div>
+      </section>
+
+      <!-- Grid Sections -->
+      <section class="grid md:grid-cols-2 gap-10 mt-16">
+        <!-- Teenlancers Card -->
+        <div id="teenlancers" class="glass rounded-3xl p-10 transform transition duration-500 hover:-translate-y-2 hover:shadow-2xl hover:shadow-indigo-500/20 group animate-float-delayed">
+          <div class="w-14 h-14 rounded-2xl bg-indigo-500/20 flex items-center justify-center mb-6 text-indigo-400">
+            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"></path></svg>
+          </div>
+          <h2 class="text-3xl font-bold mb-4 group-hover:text-indigo-300 transition-colors">For Teenlancers</h2>
+          <p class="text-slate-300 text-lg mb-6 leading-relaxed">
+            Discover real-life projects. Collaborate with global brands. Build a professional portfolio before you even finish school.
+          </p>
+          <ul class="text-slate-400 space-y-3 mb-8">
+            <li class="flex items-center"><svg class="w-5 h-5 text-indigo-400 mr-2" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg> Verified Paid Projects</li>
+            <li class="flex items-center"><svg class="w-5 h-5 text-indigo-400 mr-2" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg> Mentorship & Guidance</li>
+            <li class="flex items-center"><svg class="w-5 h-5 text-indigo-400 mr-2" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg> Flexible Hours</li>
+          </ul>
+        </div>
+
+        <!-- Companies Card -->
+        <div id="companies" class="glass rounded-3xl p-10 transform transition duration-500 hover:-translate-y-2 hover:shadow-2xl hover:shadow-pink-500/20 group animate-float">
+          <div class="w-14 h-14 rounded-2xl bg-pink-500/20 flex items-center justify-center mb-6 text-pink-400">
+            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+          </div>
+          <h2 class="text-3xl font-bold mb-4 group-hover:text-pink-300 transition-colors">For Companies</h2>
+          <p class="text-slate-300 text-lg mb-6 leading-relaxed">
+            Tap into a demographic of gen-z talent. Get fresh perspectives on marketing, design, and product validation.
+          </p>
+          <ul class="text-slate-400 space-y-3 mb-8">
+            <li class="flex items-center"><svg class="w-5 h-5 text-pink-400 mr-2" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg> Cost-Effective Talent</li>
+            <li class="flex items-center"><svg class="w-5 h-5 text-pink-400 mr-2" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg> Gen-Z Insights</li>
+            <li class="flex items-center"><svg class="w-5 h-5 text-pink-400 mr-2" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg> Fast Turnaround</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <!-- Success Modal Popup -->
+    <div id="successModal" class="fixed inset-0 z-[100] hidden items-center justify-center bg-black/60 backdrop-blur-sm opacity-0 transition-opacity duration-300">
+      <div class="glass p-10 rounded-3xl text-center transform scale-95 transition-transform duration-300" id="modalContent">
+        <div class="flex justify-center mb-6">
+          <svg class="checkmark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 52 52">
+            <circle class="checkmark__circle" cx="26" cy="26" r="25" fill="none"/>
+            <path class="checkmark__check" fill="none" d="M14.1 27.2l7.1 7.2 16.7-16.8"/>
+          </svg>
+        </div>
+        <h3 class="text-3xl font-bold mb-2">Application Received!</h3>
+        <p class="text-slate-300">We will be in touch with you shortly.</p>
+        <button id="closeModalBtn" class="mt-8 px-6 py-2 bg-[#84CC16] hover:bg-[#65A30D] text-[#0F172A] rounded-full font-bold shadow-md shadow-[#84CC16]/20 transition transform hover:-translate-y-1">Close</button>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
